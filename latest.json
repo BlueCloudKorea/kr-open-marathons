@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T10:25:00+09:00",
+  "updated_at": "2026-12-18T10:37:00+09:00",
   "source": "official_pages_verified",
   "count": 7,
   "events": [
@@ -13,6 +13,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 60000,
       "status": "open",
+      "registration_type": "취소·잔여석",
       "registration_note": "풀코스 취소·잔여석 선택 가능, 선착순 마감(종목별 1,500명), 환불기한 2026-12-18 자정",
       "requirements": null,
       "url": "http://ysmarathon.co.kr/participation/person"
@@ -26,6 +27,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 55000,
       "status": "open",
+      "registration_type": "정식접수",
       "registration_note": "선착순 4,000명, 마감일 미공표, 2026-12-10 \"마감 임박\" 공지 이후 마감 공지 없음, 08:00 집결, 제한 5시간, 티셔츠 포함",
       "requirements": "반환점 2시간 45분 이내 통과, 최근 1년 하프 2시간 이내 또는 풀 5시간 이내 완주 기록증 제출",
       "url": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15"
@@ -39,6 +41,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 50000,
       "status": "open",
+      "registration_type": "정식접수",
       "registration_note": "접수기간 2026-11-17~2027-01-20 24:00, 풀·30km 동일 50,000원, 정읍사랑상품권 1만원+기념품",
       "requirements": null,
       "url": "http://jp.myrunup.kr"
@@ -52,6 +55,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 60000,
       "status": "open",
+      "registration_type": "정식접수",
       "registration_note": "접수기간 2026-11-09~2027-01-31, 선착순 마감(마감 공지 없음)",
       "requirements": null,
       "url": "https://nobulrun.com"
@@ -65,6 +69,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 60000,
       "status": "open",
+      "registration_type": "정식접수",
       "registration_note": "접수 2026-11-23~, 마감일 미공표, 선착순 15,000명, 제한 5시간",
       "requirements": null,
       "url": "https://www.sobaekmarathon.go.kr/yeongju/"
@@ -78,6 +83,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 55000,
       "status": "open",
+      "registration_type": "정식접수",
       "registration_note": "선착순 3,000명 입금 완료 순, 신청 후 24시간 내 미입금 시 자동 취소, 마감일 미공표, 제한 5시간",
       "requirements": null,
       "url": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a"
@@ -91,6 +97,7 @@
       "course": "풀코스 (42.195km)",
       "entry_fee_krw": 80000,
       "status": "open",
+      "registration_type": "추가접수",
       "registration_note": "추가 접수 2026-11-14(토) 13:00 이후~ 선착순 마감(마감일 미공표), 종목 변경·환불 불가, 신청일 포함 3일 내 미입금 시 자동 취소, 제한 5시간",
       "requirements": "2027-03-31까지 하프 2시간 20분 이내 또는 풀 5시간 이내 완주 기록증 제출(하프 종목 없음)",
       "url": "https://k-player.or.kr/incheon2027/apply"
