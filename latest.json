@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T22:21:40+09:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T06:05:56+09:00",
   "source": "official_pages_verified",
   "count": 6,
   "events": [
@@ -89,9 +89,7 @@
       "url": "https://k-player.or.kr/incheon2027/apply"
     }
   ],
-  "changes_from_previous": [
-    "제21회 여수해양마라톤 접수 마감 — 공식 접수기간(2026-12-18 자정) 종료 후 참가신청 페이지 '마라톤대회 참가 신청이 마감되었습니다' 안내, events에서 제외(접수 가능 7곳 → 6곳)"
-  ],
+  "changes_from_previous": [],
   "upcoming": [
     {
       "name": "2027 대구마라톤 (3차 추가접수)",
