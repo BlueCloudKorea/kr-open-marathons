@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T06:09:43+09:00",
+  "source": "official_pages_verified",
+  "count": 6,
+  "events": [
+    {
+      "id": "cheongju-musimcheon-today-sun-2027",
+      "name": "2027 전마협 청주 무심천 투데이 마라톤(일)",
+      "race_date": "2027-02-21",
+      "start_time": "09:00",
+      "location": "충북 청주 무심천 롤러스케이트장",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 55000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "선착순 4,000명, 마감일 미공표, 2026-12-10 \"마감 임박\" 공지 이후 마감 공지 없음, 08:00 집결, 제한 5시간, 티셔츠 포함",
+      "requirements": "반환점 2시간 45분 이내 통과, 최근 1년 하프 2시간 이내 또는 풀 5시간 이내 완주 기록증 제출",
+      "url": "https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc15"
+    },
+    {
+      "id": "jeongeup-donghak-marathon-2027",
+      "name": "2027 정읍동학마라톤",
+      "race_date": "2027-02-28",
+      "start_time": "08:30",
+      "location": "전북 정읍체육트레이닝센터",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 50000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "접수기간 2026-11-17~2027-01-20 24:00, 풀·30km 동일 50,000원, 정읍사랑상품권 1만원+기념품",
+      "requirements": null,
+      "url": "http://jp.myrunup.kr"
+    },
+    {
+      "id": "sanbul-korea-seoul-marathon-11",
+      "name": "제11회 \"산불조심\" 한국서울마라톤",
+      "race_date": "2027-02-28",
+      "start_time": "09:00",
+      "location": "서울 수서 광평교 운동장",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 60000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "접수기간 2026-11-09~2027-01-31, 선착순 마감(마감 공지 없음)",
+      "requirements": null,
+      "url": "https://nobulrun.com"
+    },
+    {
+      "id": "yeongju-sobaek-marathon-2027",
+      "name": "2027 영주소백산마라톤",
+      "race_date": "2027-04-04",
+      "start_time": "08:30",
+      "location": "경북 영주시민운동장",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 60000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "접수 2026-11-23~, 마감일 미공표, 선착순 15,000명, 제한 5시간",
+      "requirements": null,
+      "url": "https://www.sobaekmarathon.go.kr/yeongju/"
+    },
+    {
+      "id": "worldrun-marathon-festa-2027",
+      "name": "2027 월드런 마라톤 페스타",
+      "race_date": "2027-04-10",
+      "start_time": "08:00",
+      "location": "충남 금산 인삼엑스포 광장",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 55000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "선착순 3,000명 입금 완료 순, 신청 후 24시간 내 미입금 시 자동 취소, 마감일 미공표, 제한 5시간",
+      "requirements": null,
+      "url": "https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a"
+    },
+    {
+      "id": "incheon-k-marathon-2027-additional",
+      "name": "2027 인천 K-마라톤 (추가 접수)",
+      "race_date": "2027-04-11",
+      "start_time": "08:00",
+      "location": "인천아시아드주경기장(예정)",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 80000,
+      "status": "open",
+      "registration_type": "추가접수",
+      "registration_note": "추가 접수 2026-11-14(토) 13:00 이후~ 선착순 마감(마감일 미공표), 종목 변경·환불 불가, 신청일 포함 3일 내 미입금 시 자동 취소, 제한 5시간",
+      "requirements": "2027-03-31까지 하프 2시간 20분 이내 또는 풀 5시간 이내 완주 기록증 제출(하프 종목 없음)",
+      "url": "https://k-player.or.kr/incheon2027/apply"
+    }
+  ],
+  "changes_from_previous": [
+    "2027 대구마라톤 (3차 추가접수, 오늘 10:00 오픈) 조건 재확인·상세 반영 — 풀코스 1,640명(10km 630·건강달리기 30), 풀 90,000원, 선착순, 접수 10:00~18:00, 결제 12.23 00:00~12.24 23:59, 결제 후 취소·환불 불가, 07:00부터 참가신청 화면 외 홈페이지 접속 제한, 접수 URL 추가(공식 공지 2026-12-15) — 접수 가능 6곳은 변동 없음"
+  ],
+  "upcoming": [
+    {
+      "name": "2027 대구마라톤 (3차 추가접수)",
+      "open_date": "2026-12-22",
+      "note": "10:00~18:00, 풀코스 1,640명(10km 630·건강달리기 30), 풀 90,000원, 선착순, 결제 12.23 00:00~12.24 23:59, 결제 후 취소·환불 불가, 07:00부터 참가신청 화면 외 홈페이지 접속 제한",
+      "url": "https://daegumarathon.daegu.go.kr/korAply/index.do"
+    },
+    {
+      "name": "2027 군산새만금마라톤",
+      "open_date": "2027-01",
+      "note": "1월 중 온라인 접수 오픈 예정"
+    },
+    {
+      "name": "제24회 태화강 국제마라톤",
+      "open_date": "2027-01-11",
+      "note": "10:00 오픈, 접수 2027-01-11~2027-02-04 18:00, 풀코스 45,000원, 2027-03-27 08:00 개최(풀 08:20 출발, 제한 5시간), 선착순"
+    }
+  ]
+}
