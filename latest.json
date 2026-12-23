@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T06:05:17+09:00",
+  "updated_at": "2026-12-23T10:32:55+09:00",
   "source": "official_pages_verified",
-  "count": 6,
+  "count": 7,
   "events": [
     {
       "id": "cheongju-musimcheon-today-sun-2027",
@@ -47,6 +47,20 @@
       "url": "https://nobulrun.com"
     },
     {
+      "id": "gumi-parkchunghee-marathon-2027",
+      "name": "2027 구미 박정희 마라톤",
+      "race_date": "2027-03-07",
+      "start_time": "07:20",
+      "location": "구미시민운동장",
+      "course": "풀코스 (42.195km)",
+      "entry_fee_krw": 70000,
+      "status": "open",
+      "registration_type": "정식접수",
+      "registration_note": "온라인 접수 2026-12-23(수) 10:00 오픈, 선착순 1,500명 입금 완료 순(10:26 기준 잔여 약 1,279명), 2인 이상은 단체 신청, 계좌이체만 가능(부산은행)·신청 후 3일 내 미입금 시 자동 취소, 변경·취소·환불 2027-01-15(금) 15:00까지, 배번·기념품 대회 2주 전 택배, 코스 동선·반환점·급수대는 수정 중(추후 공지), 기능성 티셔츠+완주메달",
+      "requirements": "만 18세 이상(대회일 기준)",
+      "url": "https://gumipchmarathon.kr"
+    },
+    {
       "id": "yeongju-sobaek-marathon-2027",
       "name": "2027 영주소백산마라톤",
       "race_date": "2027-04-04",
@@ -89,14 +103,10 @@
       "url": "https://k-player.or.kr/incheon2027/apply"
     }
   ],
-  "changes_from_previous": [],
+  "changes_from_previous": [
+    "2027 구미 박정희 마라톤 접수 오픈 확인 — 2026-12-23(수) 10:00 오픈(공식 홈페이지 참가신청 OPEN 안내, 실제 신청 폼 풀코스 라디오 활성화·10:26 기준 잔여 약 1,279명/1,500명), 풀코스 70,000원·출발 07:20·제한 5시간·만 18세 이상·기능성 티셔츠+완주메달, 선착순 입금 완료 순(계좌이체만 가능·신청 후 3일 내 입금), 변경·취소·환불 2027-01-15 15:00까지, 2027-03-07 구미시민운동장, 코스 동선·반환점·급수대는 수정 중(추후 공지) — 접수 가능 풀코스 6→7곳, upcoming에서 구미 제거(3→2곳)"
+  ],
   "upcoming": [
-    {
-      "name": "2027 구미 박정희 마라톤",
-      "open_date": "2026-12-23",
-      "note": "10:00 오픈(공식 홈페이지 참가신청 OPEN 안내 팝업), 선착순 마감, 풀코스 70,000원(풀 1,500명·총 15,000명), 2027-03-07 대회(구미시민운동장), 코스·제한시간 등 세부사항은 수정 중(추후 공지), 접수 gumipchmarathon.kr",
-      "url": "https://gumipchmarathon.kr"
-    },
     {
       "name": "2027 군산새만금마라톤",
       "open_date": "2027-01",
